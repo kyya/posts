@@ -1,4 +1,4 @@
-# 🚀 Windows PowerShell 终极美化与增强指南
+﻿# 🚀 Windows PowerShell 终极美化与增强指南
 
 本文档记录了如何将 Windows PowerShell 打造成一个类似 Oh My Zsh 的高效、美观的终端环境。
 
@@ -39,10 +39,10 @@ Starship 依赖 Nerd Fonts 来显示漂亮的图标（如 Git 分支、语言 Lo
 1.  **添加字体库并安装**:
     ```powershell
     scoop bucket add nerd-fonts
-    scoop install Meslo-NF
+    scoop install Maple-Mono-NF-CN
     ```
 2.  **配置终端**:
-    打开 Windows Terminal 设置 -> 外观 -> 字体，选择 **`MesloLGM Nerd Font`**。
+    打开 Windows Terminal 设置 -> 外观 -> 字体，选择 **`Maple Mono NF CN`**。
 
 ## ⚙️ 5. 配置文件 (`$PROFILE`)
 
@@ -103,3 +103,4 @@ Invoke-Expression (& { (zoxide init powershell --hook prompt | Out-String) })
 
 ---
 *Created by Gemini CLI Assistant*
+
